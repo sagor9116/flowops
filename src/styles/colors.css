@@ -1,0 +1,180 @@
+/* =========================================
+   FLOWOPS — COLOR SYSTEM
+   ========================================= */
+
+:root {
+  /* -----------------------------------------
+   01. PRIMITIVE PALETTE
+   Actual color values.
+   Light shades use lower numbers.
+   Dark shades use higher numbers.
+----------------------------------------- */
+
+  /* Brand — Plum */
+  --color-plum-100: #f3e7ed;
+  --color-plum-300: #9a5a78;
+  --color-plum-500: #7c3f5c;
+  --color-plum-700: #542a3e;
+  --color-plum-900: #5f022f;
+
+  /* Neutral — Gray */
+  --color-gray-0: #ffffff;
+  --color-gray-50: #f8fafc;
+  --color-gray-100: #f1f5f9;
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748b;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1e293b;
+  --color-gray-900: #0f172a;
+
+  /* Green */
+  --color-green-100: #bbf7d0;
+  --color-green-500: #22c55e;
+  --color-green-700: #16a34a;
+  --color-green-800: #15803d;
+
+  /* Amber */
+  --color-amber-100: #fef3c7;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-700: #b45309;
+
+  /* Red */
+  --color-red-100: #fee2e2;
+  --color-red-500: #ef4444;
+  --color-red-600: #dc2626;
+  --color-red-800: #ea0d0d;
+
+  /* Blue */
+  --color-blue-100: #bfdbfe;
+  --color-blue-500: #2563eb;
+  --color-blue-700: #1d4ed8;
+
+  /* Purple */
+  --color-purple-100: #ede9fe;
+  --color-purple-500: #8b5cf6;
+  --color-purple-600: #7c3aed;
+  --color-purple-700: #6d28d9;
+
+  /* -----------------------------------------
+   02. UI SEMANTIC TOKENS
+   What colors do in the interface.
+----------------------------------------- */
+
+  /* Backgrounds */
+  --bg-page: var(--color-gray-50);
+  --bg-surface: var(--color-gray-0);
+  --bg-subtle: var(--color-gray-100);
+  --bg-hover: var(--color-gray-100);
+  --bg-disabled: var(--color-gray-100);
+  --bg-brand-subtle: var(--color-plum-100);
+
+  /* Text */
+  --text-primary: var(--color-gray-900);
+  --text-secondary: var(--color-gray-700);
+  --text-muted: var(--color-gray-500);
+  --text-disabled: var(--color-gray-400);
+  --text-inverse: var(--color-gray-0);
+  --text-brand: var(--color-plum-500);
+
+  /* Borders */
+  --border-subtle: var(--color-gray-100);
+  --border-default: var(--color-gray-200);
+  --border-strong: var(--color-gray-300);
+  --border-brand: var(--color-plum-500);
+
+  /* Primary action */
+  --action-primary-bg: var(--color-plum-500);
+  --action-primary-bg-hover: var(--color-plum-700);
+  --action-primary-text: var(--color-gray-0);
+
+  /* Secondary action */
+  --action-secondary-bg: var(--color-gray-0);
+  --action-secondary-bg-hover: var(--color-gray-100);
+  --action-secondary-text: var(--color-gray-900);
+  --action-secondary-border: var(--color-gray-200);
+
+  /* Danger action */
+  --action-danger-bg: var(--color-red-700);
+  --action-danger-bg-hover: var(--color-red-800);
+  --action-danger-text: var(--color-gray-0);
+
+  /* Feedback */
+  --feedback-success: var(--color-green-700);
+  --feedback-warning: var(--color-amber-700);
+  --feedback-error: var(--color-red-700);
+  --feedback-info: var(--color-blue-700);
+
+  /* -----------------------------------------
+   03. FLOWOPS PRODUCT TOKENS
+   What colors mean in the product.
+----------------------------------------- */
+
+  /* Website health */
+  --health-healthy-bg: var(--color-green-100);
+  --health-healthy-text: var(--color-green-800);
+  --health-healthy-border: var(--color-green-500);
+
+  --health-attention-bg: var(--color-amber-100);
+  --health-attention-text: var(--color-amber-700);
+  --health-attention-border: var(--color-amber-500);
+
+  --health-issues-bg: var(--color-red-100);
+  --health-issues-text: var(--color-red-700);
+  --health-issues-border: var(--color-red-500);
+
+  /* Issue severity */
+  --severity-critical-bg: var(--color-red-100);
+  --severity-critical-text: var(--color-red-700);
+
+  --severity-major-bg: var(--color-amber-100);
+  --severity-major-text: var(--color-amber-700);
+
+  --severity-minor-bg: var(--color-gray-100);
+  --severity-minor-text: var(--color-gray-600);
+
+  /* Task priority */
+  --priority-high-bg: var(--color-red-100);
+  --priority-high-text: var(--color-red-700);
+
+  --priority-medium-bg: var(--color-amber-100);
+  --priority-medium-text: var(--color-amber-700);
+
+  --priority-low-bg: var(--color-gray-100);
+  --priority-low-text: var(--color-gray-600);
+
+  /* Record status */
+  --status-open-bg: var(--color-red-100);
+  --status-open-text: var(--color-red-700);
+
+  --status-to-do-bg: var(--color-gray-100);
+  --status-to-do-text: var(--color-gray-700);
+
+  --status-in-progress-bg: var(--color-blue-100);
+  --status-in-progress-text: var(--color-blue-700);
+
+  --status-upcoming-bg: var(--color-purple-100);
+  --status-upcoming-text: var(--color-purple-700);
+
+  --status-completed-bg: var(--color-green-100);
+  --status-completed-text: var(--color-green-800);
+
+  --status-resolved-bg: var(--color-green-100);
+  --status-resolved-text: var(--color-green-800);
+
+  --status-cancelled-bg: var(--color-gray-100);
+  --status-cancelled-text: var(--color-gray-600);
+
+  /* Record type */
+  --type-issue-bg: var(--color-red-100);
+  --type-issue-text: var(--color-red-700);
+
+  --type-task-bg: var(--color-blue-100);
+  --type-task-text: var(--color-blue-700);
+
+  --type-maintenance-bg: var(--color-purple-100);
+  --type-maintenance-text: var(--color-purple-700);
+}

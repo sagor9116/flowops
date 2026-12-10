@@ -1,0 +1,19 @@
+/* ==========================================================================
+   LAYOUT ||  Defines global layout constraints used throughout FlowOps.
+   ========================================================================== */
+:root {
+  /* Container widths */
+  --layout-container-sm: 48rem; /* 768px */
+  --layout-container-md: 64rem; /* 1024px */
+  --layout-container-lg: 80rem; /* 1280px */
+
+  /* Content widths */
+  --layout-content-sm: 30rem; /* 480px */
+  --layout-content-md: 40rem; /* 640px */
+  --layout-content-lg: 50rem; /* 800px */
+
+  /* Text widths */
+  --layout-text-sm: 45ch;
+  --layout-text-md: 60ch;
+  --layout-text-lg: 75ch;
+}
